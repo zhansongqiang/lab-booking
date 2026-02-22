@@ -1,0 +1,17 @@
+{
+  "name": "lab-booking",
+  "version": "1.0.0",
+  "description": "理化生实验室预约登记系统",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "sql.js": "^1.10.3",
+    "mysql2": "^3.6.5",
+    "bcryptjs": "^2.4.3",
+    "express-session": "^1.17.3",
+    "dotenv": "^16.3.1"
+  }
+}
